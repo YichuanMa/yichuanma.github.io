@@ -2,6 +2,7 @@
 layout: archive
 permalink: /
 title: "Hi, there!"
+browser_title: "Yichuan"
 author_profile: true
 redirect_from: 
   - /about/
