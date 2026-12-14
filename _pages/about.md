@@ -39,9 +39,9 @@ Currently, I am a Post-doctoral Research Fellow in the Department of Geography a
 
 ## ✍️ Editorial and reivew experience
 ------
-**·** Guest editor for *Remote Sensing* Special Issue "[Radiative Transfer Models for Remote Sensing Land Surface Parameter Estimation](https://www.mdpi.com/journal/remotesensing/special_issues/74JW6QG70G)"
+**·** Guest editor for *Remote Sensing* Special Issue
 
-**·** Active reviewer for leading international journals (with over 90 completed reviews), including *Remote Sensing of Environment*, *ISPRS Journal of Photogrammetry and Remote Sensing*, *IEEE Transactions on Geoscience and Remote Sensing*, *International Journal of Applied Earth Observation and Geoinformation*, *GIScience & Remote Sensing*, *Journal of Remote Sensing*, *Science of Remote Sensing*, *Agricultural and Forest Meteorology*, *Applied Energy*, *Renewable Energy*, *Journal of Hydrology*, *Atmospheric Chemistry and Physics*, *Building and Envrionment*, etc.
+**·** Active reviewer for leading international journals, including *Remote Sensing of Environment*, *Computer Science Review*, *ISPRS Journal of Photogrammetry and Remote Sensing*, *IEEE Transactions on Geoscience and Remote Sensing*, *International Journal of Applied Earth Observation and Geoinformation*, *GIScience & Remote Sensing*, *Journal of Remote Sensing*, *Science of Remote Sensing*, *Agricultural and Forest Meteorology*, *Applied Energy*, *Renewable Energy*, *Journal of Hydrology*, *Atmospheric Chemistry and Physics*, *Building and Envrionment*, etc.
 
 ## 🔬 Research Interest {#research}
 ------
